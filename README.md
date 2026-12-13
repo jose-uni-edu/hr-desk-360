@@ -2,7 +2,7 @@
 
 Bir üretim fabrikasının insan kaynakları verilerini tek ekranda toplayan bir analitik panel. Dört modülden oluşur: **personel analitiği**, **devamsızlık ve izin analizi**, **performans ve yetkinlik takibi** ve **işe alım hunisi**. Uygulama ilk açılışta gerçekçi demo verisiyle gelir; yeni kayıt eklenebilir, silinebilir ve tüm grafikler anında güncellenir.
 
-🔗 **Canlı demo:** https://SITE-ADINIZ.netlify.app _(yayına aldıktan sonra kendi linkinizle değiştirin)_
+🔗 **Canlı demo:** [hr-desk-360.netlify.app](https://hr-desk-360.netlify.app)
 
 ![Personel sekmesi](docs/personel.png)
 
@@ -62,8 +62,8 @@ Bir üretim fabrikasının insan kaynakları verilerini tek ekranda toplayan bir
 Bilgisayarınızda [Node.js](https://nodejs.org) (20.19 veya üzeri) kurulu olmalıdır.
 
 ```bash
-git clone https://github.com/KULLANICI-ADINIZ/fabrika-ik-paneli.git
-cd fabrika-ik-paneli
+git clone https://github.com/jose-uni-edu/hr-desk-360.git
+cd hr-desk-360
 npm install
 npm run dev
 ```
@@ -100,9 +100,10 @@ src/
 
 Bu proje yapay zeka destekli geliştirme ile hazırlandı:
 
-- **Claude** ile proje fikri, modüllerin kapsamı ve İK göstergelerinin formülleri (turnover, Bradford Faktörü, dönüşüm oranı) belirlendi; bileşenler adım adım birlikte yazıldı.
-- **VS Code + GitHub Copilot** ile kod düzenlendi, açıklama satırları ve küçük düzeltmeler yapıldı.
-- Kullanılan örnek istemler (prompt): _"Fabrika için İK analitik paneli tasarla, dört modül olsun"_, _"Devamsızlıkta riskli çalışanı nasıl tespit ederim?"_, _"Bu bileşende formu ve listeyi açıkla"_
+
+- **VS Code** ile proje bilgisayarda oluşturuldu, çalıştırıldı, düzenlendi ve GitHub'a gönderildi.
+- **VS Code ve yerleşik yapay zeka sohbeti (Copilot Chat)** ile proje bilgisayarda oluşturuldu, çalıştırıldı ve GitHub'a gönderildi; formüllerin (turnover, Bradford Faktörü) açıklamaları için yapay zekaya sorular soruldu.
+
 
 ## 📸 Ekran Görüntüleri
 
@@ -112,4 +113,4 @@ Bu proje yapay zeka destekli geliştirme ile hazırlandı:
 
 ## 📝 Not
 
-Uygulamadaki tüm kişi ve veriler **hayalidir**, eğitim amaçlı oluşturulmuştur.
+Uygulamadaki tüm kişi ve veriler eğitim amaçlı oluşturulmuştur.
