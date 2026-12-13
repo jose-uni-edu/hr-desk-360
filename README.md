@@ -98,11 +98,8 @@ src/
 
 ## 🤖 Yapay Zeka Kullanımı
 
-Bu proje yapay zeka destekli geliştirme ile hazırlandı:
-
-
-- **VS Code** ile proje bilgisayarda oluşturuldu, çalıştırıldı, düzenlendi ve GitHub'a gönderildi.
-- **VS Code ve yerleşik yapay zeka sohbeti (Copilot Chat)** ile proje bilgisayarda oluşturuldu, çalıştırıldı ve GitHub'a gönderildi; formüllerin (turnover, Bradford Faktörü) açıklamaları için yapay zekaya sorular soruldu.
+- **Claude:** Uygulamanın kodu Claude ile yazıldı. Modüllerin tasarımında, İK formüllerinde (turnover, Bradford Faktörü, dönüşüm oranı) ve kurulum ile yayınlama adımlarında Claude'dan destek alındı.
+- **VS Code:** Proje bu editörde oluşturuldu, çalıştırıldı, düzenlendi ve GitHub'a gönderildi.
 
 
 ## 📸 Ekran Görüntüleri
