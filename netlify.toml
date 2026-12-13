@@ -1,0 +1,7 @@
+# Netlify yayın ayarları
+[build]
+  command = "npm run build"   # Projeyi derleyen komut
+  publish = "dist"            # Derlenen dosyaların bulunduğu klasör
+
+[build.environment]
+  NODE_VERSION = "22"
